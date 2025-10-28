@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
+
+    /* Navbar */
+    header { background: #222; padding: 15px 0; position: fixed; top: 0; width: 100%; z-index: 100; }
+    nav { display: flex; justify-content: center; gap: 20px; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #00adb5; }
+
+    /* Hero */
+    .hero {
+      height: 90vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      background: linear-gradient(135deg,#00adb5,#393e46); color: #fff; text-align: center;
+    }
+    .hero h1 { font-size: 3rem; }
+    .hero p { margin-top: 10px; font-size: 1.2rem; }
+
+    section { padding: 80px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 25px; }
+
+    .card {
+      background: #fff; padding: 20px; border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin: 15px 0;
+    }
+
+    .skills-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .skill { background: #00adb5; color: #fff; padding: 8px 15px; border-radius: 20px; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 20px; }
+
+    .education { display: flex; flex-direction: column; gap: 15px; }
+    .edu-item { background: #fff; padding: 15px; border-left: 5px solid #00adb5; border-radius: 5px; }
+
+    .contact a { color: #00adb5; font-weight: bold; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    footer { background: #222; color: #fff; text-align: center; padding: 15px; margin-top: 40px; }
+
+    html { scroll-behavior: smooth; }
+    @media(max-width:600px){ .hero h1{font-size:2rem;} }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Hi, I'm vishnu BCA 2nd YEAR</h1>
+    <p>Student | Developer | Learner</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a passionate learner who loves coding and problem-solving. I enjoy working with Python, C++, and web technologies. My goal is to build impactful digital projects.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+    </div>
+  </section>
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Library Management System</h3>
+        <p>A Python project to manage books and students efficiently.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A clean website built with HTML, CSS, JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card contact">
+      <p>Email: <a href="mailto;vishnu@example.com">vishnu@example.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/vishnu</a></p>
+      <p>GitHub: <a href="#">github.com/vishnu</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> vishnu | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Footer year update
+    document.getElementById("year").innerText = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
